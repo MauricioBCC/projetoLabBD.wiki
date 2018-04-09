@@ -1,0 +1,50 @@
+## Usuários
+### Professor
+ - Adiciona, exclui e altera questões, vídeos, tópicos e sub-tópicos das matérias que lecionar.
+ - Responde a dúvidas de alunos que forem postadas nos exercícios. <sub><sup>(Mensagens privadas também vão existir?)</sup></sub>
+- Publica avisos no _feed_
+- Cada professor está ligado a uma ou mais matérias.
+### Aluno
+ - Resolve exercícios.
+ - Assiste vídeos.
+ - Tem um nível relacionado a cada matéria, tópico e sub-tópico
+ - Tem um avatar personalizável:
+     * Avatares são disponibilizados conforme o aluno atinge um determinado nível em um conjunto de tópicos/matérias. Por exemplo, para abrir o avatar de Arquimedes poderia ser necessário atingir nível 5 em Geometria Plana e nível 3 em Ótica.
+ - Dá nota a questões.
+ - Comenta questões, no intuito de discutir métodos de resolução, tirar dúvidas, etc.
+### Administrador
+- Adiciona, exclui e altera questões, vídeos, tópicos e sub-tópicos de qualquer matéria.
+- Cadastra professores.
+
+## Matérias, tópicos e sub-tópicos
+ - Cada matéria é divida em tópicos e cada tópico em sub-tópicos. Por exemplo, podemos ter uma matéria 'Matemática', subdivida em um tópico 'Geometria' e subdividido em um sub-tópico 'Triângulos Isósceles'.
+ - O nível de um aluno em uma matéria depende do seu nível nos tópicos e sub-tópicos dela.
+ - Conforme o nível do aluno cresce em uma matéria, tópico e sub-tópico novas questões, tópicos e sub-tópicos são abertos. Assim, um aluno pode ter que atingir nível 3 no sub-tópico 'Triângulos Retângulos' para abrir o sub-tópico 'Triângulos Quaisquer' e suas questões.
+ - Além de conter questões, vídeos didáticos também são disponibilizados para os alunos.
+
+## Questões
+ - Tem uma ou mais resoluções associada a ela.
+ - Pode pertencer a mais de uma matéria, tópico e sub-tópico.
+ - Tem um nível de dificuldade, que será usado para determinar se um aluno deve ou não ter acesso a uma questão de acordo com o seu nível em um determinado sub-tópico.
+ - Ao acertar uma questão, o aluno ganha pontos para cada sub-tópico relacionado a questão. A quantidade de pontos ganha pode ser maior para um determinado sub-tópico.
+ - Cada questão tem uma sessão de comentários de alunos, onde alunos poderão tirar dúvidas, discutir métodos de resolução e fazer perguntas. Tanto alunos quanto professores podem postar nesse espaço.
+ - A resolução de uma questão e seus comentários não devem estar visíveis por padrão (só aparecem depois que o aluno já respondeu a questão ou se clicar para aparecer).
+ - As alternativas de uma questão podem mudar de ordem e de valor. 
+
+## Níveis
+ - Para avançar um nível o aluno deve conseguir uma certa quantidade de pontos (através de questões).
+ - A quantidade de pontos para avançar um nível não é constante. Ou seja, avançar do nível 1 para o nível 2 pode ser mais fácil do que avançar do nível 9 para o nível 10.
+ - Como mencionado anteriormente, níveis estão associados a matérias, tópicos, sub-tópicos e alunos.
+ 
+## Outras informações
+ - Qualquer um pode se cadastrar como aluno no sistema.
+ - Um usuário deve estar logado para ter acesso às matérias.
+ - Ao entrar no sistema, um aluno tem acesso tem acesso a um conjunto de questões e vídeos separados por matéria. 
+ 
+### Página Inicial
+ - Tem uma lista das matérias e o progresso (nível) do aluno em cada uma delas.
+ - Contém um _feed_ com:
+    * Alunos em destaque (o aluno pode escolher aparecer). Esse destaque pode ser avaliado por semana.
+    * Publicações de alunos
+    * Avisos de professores (em destaque)
+ - A página inicial mostra imagens e mensagens motivacionais de pessoas que são referência para os alunos.
