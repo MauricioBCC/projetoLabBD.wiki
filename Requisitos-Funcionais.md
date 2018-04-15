@@ -22,7 +22,7 @@
  - Cada disciplina é divida em temas e cada tema em tópicos. Por exemplo, podemos ter uma disciplina 'Matemática', subdivida em um tema 'Geometria' e subdividido em um tópico 'Triângulos Isósceles'.
  - O nível de um aluno em uma disciplina depende do seu nível nos temas e tópicos dela.
  - Conforme o nível do aluno cresce em uma disciplina, tema e tópico novas questões, temas e tópicos são abertos. Assim, um aluno pode ter que atingir nível 3 no tópico 'Triângulos Retângulos' para abrir o tópico 'Triângulos Quaisquer' e suas questões.
- - Além de conter questões, vídeos didáticos também são disponibilizados para os alunos.
+ - Além de conter questões, vídeos, livros e outros materiais didáticos também são disponibilizados para os alunos.
 
 ## Questões
  - Tem uma ou mais resoluções associada a ela.
