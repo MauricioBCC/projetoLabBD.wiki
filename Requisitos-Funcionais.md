@@ -11,7 +11,7 @@
  - Tem um nível relacionado a cada matéria, tópico e sub-tópico
  - Tem um avatar personalizável:
      * Avatares são disponibilizados conforme o aluno atinge um determinado nível em um conjunto de tópicos/matérias. Por exemplo, para abrir o avatar de Arquimedes poderia ser necessário atingir nível 5 em Geometria Plana e nível 3 em Ótica.
- - Dá nota a questões.
+ - Dá nota a questões, e material didático.
  - Comenta questões, no intuito de discutir métodos de resolução, tirar dúvidas, etc.
 ### Administrador
 - Adiciona, exclui e altera questões, vídeos, tópicos e sub-tópicos de qualquer matéria.
