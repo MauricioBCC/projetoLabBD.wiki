@@ -1,6 +1,6 @@
 ## Usuários
 ### Professor
-- Adiciona, exclui e altera questões, vídeos, temas e temas das disciplinas que lecionar.
+- Adiciona, exclui e altera questões, vídeos, temas e tópicos das disciplinas que lecionar.
 - Responde a dúvidas de alunos que forem postadas nos exercícios.
 - Publica avisos no _feed_
 - Cada professor está ligado a uma ou mais disciplinas.
