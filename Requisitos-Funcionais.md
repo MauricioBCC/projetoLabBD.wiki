@@ -4,6 +4,7 @@
  - Responde a dúvidas de alunos que forem postadas nos exercícios. <sub><sup>(Mensagens privadas também vão existir?)</sup></sub>
 - Publica avisos no _feed_
 - Cada professor está ligado a uma ou mais matérias.
+- Pode escolher qualquer avatar
 ### Aluno
  - Resolve exercícios.
  - Assiste vídeos.
@@ -15,6 +16,7 @@
 ### Administrador
 - Adiciona, exclui e altera questões, vídeos, tópicos e sub-tópicos de qualquer matéria.
 - Cadastra professores.
+- Pode escolher qualquer avatar
 
 ## Matérias, tópicos e sub-tópicos
  - Cada matéria é divida em tópicos e cada tópico em sub-tópicos. Por exemplo, podemos ter uma matéria 'Matemática', subdivida em um tópico 'Geometria' e subdividido em um sub-tópico 'Triângulos Isósceles'.
