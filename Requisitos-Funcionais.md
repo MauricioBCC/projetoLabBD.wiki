@@ -31,7 +31,7 @@
  - Ao acertar uma questão, o aluno ganha pontos para cada tópico relacionado a questão. A quantidade de pontos ganha pode ser maior para um determinado tópico.
  - Cada questão tem uma sessão de comentários de alunos, onde alunos poderão tirar dúvidas, discutir métodos de resolução e fazer perguntas. Tanto alunos quanto professores podem postar nesse espaço.
  - A resolução de uma questão e seus comentários não devem estar visíveis por padrão (só aparecem depois que o aluno já respondeu a questão ou se clicar para aparecer).
- - As alternativas de uma questão podem mudar de ordem e de valor. 
+ - As alternativas de uma questão podem mudar de ordem e de valor. As questões também podem ficar mais difíceis colocando alternativas incorretas com valores mais plausíveis.
 
 ## Níveis
  - Para avançar um nível o aluno deve conseguir uma certa quantidade de pontos (através de questões).
